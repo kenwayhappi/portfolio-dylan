@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCHOUAMENI DYLAN FRANCES - Architecture Portfolio</title>
+    <meta name="description" content="Portfolio de Tchouameni Dylan Frances, Dessinateur Projeteur en Architecture.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Animated Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">TD<span>F.</span></a>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="lang-text" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                <li><a href="#parcours" class="lang-text" data-fr="Parcours" data-en="Path">Parcours</a></li>
+                <li><a href="#projets-rendus" class="lang-text" data-fr="Rendus 3D" data-en="3D Renders">Rendus 3D</a></li>
+                <li><a href="#realisations" class="lang-text" data-fr="Réalisations" data-en="Realizations">Réalisations</a></li>
+                <li><a href="#projets-plan" class="lang-text" data-fr="Plans PDF" data-en="Plans PDF">Plans PDF</a></li>
+                
+                <li class="nav-controls">
+                    <!-- Language Toggle -->
+                    <button id="lang-btn" class="ctrl-btn" title="Changer de langue / Change language">EN</button>
+                    <!-- Theme Toggle -->
+                    <button id="theme-btn" class="ctrl-btn" title="Basculer le thème / Toggle theme"><i class="fas fa-sun"></i></button>
+                </li>
+
+                <li><a href="#contact" class="btn-contact-nav lang-text" data-fr="Contact" data-en="Contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="accueil" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content" data-animate="fade-up">
+                <div class="tech-badge lang-text" data-fr="Architecte & Designer 3D" data-en="Architect & 3D Designer">Architecte & Designer 3D</div>
+                <h1>Dylan <br><span class="text-gradient">Frances</span></h1>
+                <h2 class="typing-text lang-text" data-fr="Dessinateur Projeteur en Architecture" data-en="Architectural Draftsman">Dessinateur Projeteur en Architecture</h2>
+                <p class="lang-text" data-fr="Conception architecturale, modélisation 3D avancée et rendus photoréalistes pour des projets d'exception." data-en="Architectural design, advanced 3D modeling, and photorealistic renders for exceptional projects.">Conception architecturale, modélisation 3D avancée et rendus photoréalistes pour des projets d'exception.</p>
+                <div class="hero-buttons">
+                    <a href="#projets-rendus" class="btn btn-primary btn-glow lang-text" data-fr="Explorer mon travail" data-en="Explore my work">Explorer mon travail</a>
+                    <a href="assets/CV%20PROJECTEUR%20.pdf" download="CV_Dylan_Frances.pdf" class="btn btn-secondary lang-text" data-fr="<i class='fas fa-download'></i> Télécharger CV" data-en="<i class='fas fa-download'></i> Download CV"><i class="fas fa-download"></i> Télécharger CV</a>
+                </div>
+            </div>
+            <div class="hero-image" data-animate="fade-left">
+                <div class="img-wrapper" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
+                    <img src="assets/photo.jpeg" alt="Tchouameni Dylan Frances">
+                    <div class="img-border-glow"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Parcours & Compétences -->
+    <section id="parcours" class="about section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="subtitle lang-text" data-fr="Qui suis-je ?" data-en="Who am I?">Qui suis-je ?</span>
+                <h2 class="lang-text" data-fr="Mon Parcours" data-en="My Path">Mon Parcours</h2>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Objectif -->
+                <div class="glass-card objective-card" data-animate="fade-up" data-tilt data-tilt-max="2">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="lang-text" data-fr="Passionné par l'architecture et le design, je mets mon expertise en ArchiCAD et Lumion au service de projets précis et créatifs. Mon but : allier esthétique futuriste et fonctionnalité parfaite pour réaliser des constructions d’exception." data-en="Passionate about architecture and design, I use my expertise in ArchiCAD and Lumion for precise and creative projects. My goal: to combine futuristic aesthetics and perfect functionality to build exceptional constructions.">Passionné par l'architecture et le design, je mets mon expertise en ArchiCAD et Lumion au service de projets précis et créatifs. Mon but : allier esthétique futuriste et fonctionnalité parfaite pour réaliser des constructions d’exception.</p>
+                </div>
+
+                <!-- Stats/Skills -->
+                <div class="skills-mini-grid" data-animate="fade-up" data-delay="0.1s">
+                    <div class="glass-card stat-item" data-tilt data-tilt-max="10" data-tilt-scale="1.05">
+                        <div class="icon-wrapper"><i class="fas fa-cube"></i></div>
+                        <h4 class="lang-text" data-fr="Modélisation 3D" data-en="3D Modeling">Modélisation 3D</h4>
+                        <p>ArchiCAD, SketchUp</p>
+                    </div>
+                    <div class="glass-card stat-item" data-tilt data-tilt-max="10" data-tilt-scale="1.05">
+                        <div class="icon-wrapper"><i class="fas fa-image"></i></div>
+                        <h4 class="lang-text" data-fr="Rendus" data-en="Rendering">Rendus</h4>
+                        <p>Lumion, Photoshop</p>
+                    </div>
+                    <div class="glass-card stat-item" data-tilt data-tilt-max="10" data-tilt-scale="1.05">
+                        <div class="icon-wrapper"><i class="fas fa-drafting-compass"></i></div>
+                        <h4 class="lang-text" data-fr="Plans" data-en="Plans">Plans</h4>
+                        <p>AutoCAD, 2D/3D</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline (Design Innovant) -->
+            <div class="timeline-container mt-5">
+                <div class="timeline">
+                    <div class="timeline-item" data-animate="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content" data-tilt data-tilt-max="5">
+                            <span class="tech-badge date lang-text" data-fr="Jan 2024 – Sep 2024" data-en="Jan 2024 – Sep 2024">Jan 2024 – Sep 2024</span>
+                            <h3 class="lang-text" data-fr="Assistant Architecte" data-en="Architect Assistant">Assistant Architecte</h3>
+                            <h4>Yaoundé</h4>
+                            <p class="lang-text" data-fr="Plans détaillés, rénovation, modélisation 3D, design." data-en="Detailed plans, renovation, 3D modeling, design.">Plans détaillés, rénovation, modélisation 3D, design.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-animate="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content" data-tilt data-tilt-max="5">
+                            <span class="tech-badge date lang-text" data-fr="Juin 2022 – Août 2023" data-en="Jun 2022 – Aug 2023">Juin 2022 – Août 2023</span>
+                            <h3 class="lang-text" data-fr="Dessinateur Projecteur" data-en="Building Draftsman">Dessinateur Projecteur</h3>
+                            <h4>SOCIETE IMMOBILIERE ET OISIF</h4>
+                            <p class="lang-text" data-fr="Conception de documents techniques." data-en="Design of technical documents.">Conception de documents techniques.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-animate="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content" data-tilt data-tilt-max="5">
+                            <span class="tech-badge date">2021 - 2022</span>
+                            <h3 class="lang-text" data-fr="CQP & BTS Bâtiment" data-en="HND Building">CQP & BTS Bâtiment</h3>
+                            <h4>C.I.S FORMATION & IUS</h4>
+                            <p class="lang-text" data-fr="Dessin industriel 2D/3D." data-en="2D/3D Industrial Drafting.">Dessin industriel 2D/3D.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Rendus 3D (Images 1-5) -->
+    <section id="projets-rendus" class="projects section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="subtitle lang-text" data-fr="Créations Digitales" data-en="Digital Creations">Créations Digitales</span>
+                <h2 class="lang-text" data-fr="Rendus 3D & Modélisations" data-en="3D Renders & Modeling">Rendus 3D & Modélisations</h2>
+            </div>
+            
+            <div class="projects-grid innovative-grid">
+                <!-- Utilisation des meilleures images pour les rendus -->
+                <div class="glass-card project-card featured" data-tilt data-tilt-max="5" data-animate="zoom-in">
+                    <div class="project-img">
+                        <img src="assets/project_5.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <h3><span class="lang-text" data-fr="Projet Commercial" data-en="Commercial Project">Projet Commercial</span></h3>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.1s">
+                    <div class="project-img">
+                        <img src="assets/project_3.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.2s">
+                    <div class="project-img">
+                        <img src="assets/project_1.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.3s">
+                    <div class="project-img">
+                        <img src="assets/project_4.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card featured" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.4s">
+                    <div class="project-img">
+                        <img src="assets/project_2.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <h3><span class="lang-text" data-fr="Perspective Extérieure" data-en="Exterior Perspective">Perspective Extérieure</span></h3>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.5s">
+                    <div class="project-img">
+                        <img src="assets/project_10.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.6s">
+                    <div class="project-img">
+                        <img src="assets/project_11.jpeg" alt="Rendu 3D" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center mt-4 text-muted"><i class="fas fa-mouse-pointer"></i> <span class="lang-text" data-fr="Cliquez sur une image pour l'agrandir" data-en="Click on an image to enlarge it">Cliquez sur une image pour l'agrandir</span>.</p>
+        </div>
+    </section>
+
+    <!-- 4. Réalisations (Photos réelles 6-9) -->
+    <section id="realisations" class="projects section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="subtitle lang-text" data-fr="Sur le Terrain" data-en="In the Field">Sur le Terrain</span>
+                <h2 class="lang-text" data-fr="Réalisations & Chantiers" data-en="Realizations & Sites">Réalisations & Chantiers</h2>
+            </div>
+            
+            <div class="projects-grid innovative-grid">
+                <div class="glass-card project-card featured" data-tilt data-tilt-max="5" data-animate="zoom-in">
+                    <div class="project-img">
+                        <img src="assets/project_6.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.1s">
+                    <div class="project-img">
+                        <img src="assets/project_7.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.2s">
+                    <div class="project-img">
+                        <img src="assets/project_8.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card featured" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.3s">
+                    <div class="project-img">
+                        <img src="assets/project_9.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.4s">
+                    <div class="project-img">
+                        <img src="assets/project_12.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-tilt data-tilt-max="5" data-animate="zoom-in" data-delay="0.5s">
+                    <div class="project-img">
+                        <img src="assets/project_13.jpeg" alt="Photo Réelle" class="clickable-image">
+                        <div class="zoom-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projet sur plan (PDF) -->
+    <section id="projets-plan" class="pdf-section section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="subtitle lang-text" data-fr="Documents Techniques" data-en="Technical Documents">Documents Techniques</span>
+                <h2 class="lang-text" data-fr="Plans & Portfolios (PDF)" data-en="Plans & Portfolios (PDF)">Plans & Portfolios (PDF)</h2>
+            </div>
+            
+            <div class="pdf-grid">
+                <div class="glass-card pdf-card" data-tilt data-tilt-max="10" data-animate="zoom-in" data-delay="0.1s">
+                    <div class="pdf-icon-wrapper"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="lang-text" data-fr="Portfolio Complet" data-en="Full Portfolio">Portfolio Complet</h3>
+                    <p class="lang-text" data-fr="Recueil complet de mes réalisations." data-en="Full collection of my work.">Recueil complet de mes réalisations.</p>
+                    <a href="assets/PORFOLIO.pdf" target="_blank" class="btn btn-primary btn-glow mt-3"><span class="lang-text" data-fr="Ouvrir le PDF" data-en="Open PDF">Ouvrir le PDF</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="glass-card pdf-card" data-tilt data-tilt-max="10" data-animate="zoom-in" data-delay="0.2s">
+                    <div class="pdf-icon-wrapper"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="lang-text" data-fr="Plan Boutique Douala" data-en="Douala Shop Plan">Plan Boutique Douala</h3>
+                    <p class="lang-text" data-fr="Plan architectural détaillé." data-en="Detailed architectural plan.">Plan architectural détaillé.</p>
+                    <a href="assets/PLAN%20BOUTIQUE%20DOUALA.pdf" target="_blank" class="btn btn-primary btn-glow mt-3"><span class="lang-text" data-fr="Ouvrir le PDF" data-en="Open PDF">Ouvrir le PDF</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- PDF 3: DUPLEX -->
+                <div class="glass-card pdf-card" data-tilt data-tilt-max="10" data-animate="zoom-in" data-delay="0.3s">
+                    <div class="pdf-icon-wrapper"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="lang-text" data-fr="Projet Duplex" data-en="Duplex Project">Projet Duplex</h3>
+                    <p class="lang-text" data-fr="Plans et conceptions d'un duplex moderne." data-en="Plans and designs of a modern duplex.">Plans et conceptions d'un duplex moderne.</p>
+                    <a href="assets/DUPLEX.pdf" target="_blank" class="btn btn-primary btn-glow mt-3"><span class="lang-text" data-fr="Ouvrir le PDF" data-en="Open PDF">Ouvrir le PDF</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (WhatsApp Redirection) -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="subtitle lang-text" data-fr="Collaborons" data-en="Let's collaborate">Collaborons</span>
+                <h2 class="lang-text" data-fr="Contactez-moi" data-en="Contact Me">Contactez-moi</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="glass-card contact-info" data-animate="fade-right">
+                    <h3 class="lang-text" data-fr="Discutons de votre projet" data-en="Let's talk about your project">Discutons de votre projet</h3>
+                    <p class="lang-text" data-fr="Envoyez-moi un message directement via WhatsApp pour une réponse rapide." data-en="Send me a message directly via WhatsApp for a quick response.">Envoyez-moi un message directement via WhatsApp pour une réponse rapide.</p>
+                    
+                    <div class="info-item mt-4">
+                        <div class="icon-wrapper"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="text">
+                            <h4 class="lang-text" data-fr="Localisation" data-en="Location">Localisation</h4>
+                            <p>Yaoundé, Cameroun</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon-wrapper"><i class="fab fa-whatsapp"></i></div>
+                        <div class="text">
+                            <h4 class="lang-text" data-fr="WhatsApp" data-en="WhatsApp">WhatsApp</h4>
+                            <p><a href="https://wa.me/237653185680" target="_blank">+237 653 185 680</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card contact-form-container" data-animate="fade-left">
+                    <form id="whatsapp-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="wa-name" class="lang-placeholder tech-input" data-fr="Votre Nom" data-en="Your Name" placeholder="Votre Nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="wa-subject" class="lang-placeholder tech-input" data-fr="Sujet de votre message" data-en="Subject of your message" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="wa-message" rows="5" class="lang-placeholder tech-input" data-fr="Votre Message" data-en="Your Message" placeholder="Votre Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-glow"><i class="fab fa-whatsapp"></i> <span class="lang-text" data-fr="Envoyer sur WhatsApp" data-en="Send on WhatsApp">Envoyer sur WhatsApp</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content glass-card">
+                <div class="footer-logo">TD<span>F.</span></div>
+                <p>&copy; 2026 T. Dylan Frances. <span class="lang-text" data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL POUR LES IMAGES -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
